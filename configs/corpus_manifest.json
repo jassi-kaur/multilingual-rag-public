@@ -1,0 +1,26 @@
+[
+  {
+    "document_id": "doc_3a2f0307bee2956fb4488871626ae317a14b1bb9628c1d512c55eddcb0a9c302",
+    "filename": "1751-0473-7-7.pdf",
+    "path": "documents/1751-0473-7-7.pdf",
+    "sha256": "3a2f0307bee2956fb4488871626ae317a14b1bb9628c1d512c55eddcb0a9c302",
+    "file_size_bytes": 1784563,
+    "page_count": 10,
+    "metadata": {
+      "title": null,
+      "subject": null,
+      "keywords": null,
+      "creation_date": "D:20120727035410+08'00'",
+      "modification_date": "D:20150917222950+05'30'"
+    },
+    "status": "catalogued",
+    "source_origin": "BioMed Central / Springer Nature - publisher PDF",
+    "license": "CC BY 2.0",
+    "citation": "Ramakrishnan C, Patnia A, Hovy E, Burns GAP. Layout-aware text extraction from full-text PDF of scientific articles. Source Code for Biology and Medicine. 2012;7:7.",
+    "doi": "10.1186/1751-0473-7-7",
+    "pmcid": "PMC3441580",
+    "source_url": "https://link.springer.com/article/10.1186/1751-0473-7-7",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "download_date": "2026-11-27"
+  }
+]

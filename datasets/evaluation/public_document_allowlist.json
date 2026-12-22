@@ -1,0 +1,13 @@
+{
+  "allowlist_schema_version": 1,
+  "documents": [
+    {
+      "document_id": "doc_3a2f0307bee2956fb4488871626ae317a14b1bb9628c1d512c55eddcb0a9c302",
+      "source": "1751-0473-7-7.pdf",
+      "licence": "CC BY 2.0",
+      "licence_url": "http://creativecommons.org/licenses/by/2.0",
+      "title": "Layout-aware text extraction from full-text PDF of scientific articles",
+      "origin": "https://doi.org/10.1186/1751-0473-7-7"
+    }
+  ]
+}

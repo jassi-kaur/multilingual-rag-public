@@ -1,0 +1,50 @@
+﻿# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local uploaded documents
+documents/*
+!documents/.gitkeep
+
+# Generated models and vector indexes
+/models/
+/vector_store/
+/artifacts/
+*.faiss
+*.index
+
+# Logs and temporary files
+*.log
+*.tmp
+
+!documents/1751-0473-7-7.pdf
+# Generated corpus metadata
+datasets/processed/
+
+# Private evaluation data
+datasets/evaluation/private/
+experiments/results/private/

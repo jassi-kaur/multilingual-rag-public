@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multilingual-rag"
+version = "0.1.0"
+description = "A multilingual Retrieval-Augmented Generation system for cross-lingual document retrieval."
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic==2.14.3",
+    "transformers==5.23.0",
+    "numpy==2.5.5",
+    "sentence-transformers==6.3.0",
+    "pymupdf==2.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+markers = [
+    "slow: marks tests that are slow to run (e.g. tests loading ML models)",
+]
