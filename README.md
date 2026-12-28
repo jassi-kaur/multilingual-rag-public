@@ -54,8 +54,8 @@ How effectively can multilingual embedding models retrieve semantically relevant
 | Frontend | HTML, CSS, JavaScript |
 | Embedding framework | Sentence Transformers |
 | Initial embedding model | intfloat/multilingual-e5-small |
-| Initial similarity search | NumPy |
-| Future vector indexing | FAISS CPU |
+| Exact similarity search | NumPy |
+| Vector indexing | FAISS CPU (IndexFlatIP) |
 | LLM runtime | Ollama |
 | Initial language model | Llama 3.2 3B |
 | PDF processing | PyMuPDF |
@@ -85,6 +85,7 @@ Multilingual-RAG/
 ├── src/
 │   └── multilingual_rag/
 │       ├── ingestion/
+│       ├── embeddings/
 │       ├── retrieval/
 │       ├── generation/
 │       └── evaluation/
@@ -153,16 +154,19 @@ The datasets/evaluation/ directory contains only the public document allowlist. 
 - [x] Embedding artifact verification and safe loading.
 - [x] Numerical validation and reproducibility diagnostics.
 - [x] Stage 3.4 implementation and validation.
+- [x] NumPy exact retrieval with deterministic ranking.
+- [x] FAISS exact indexing, persistence and integrity verification.
 
 **Pending:**
 
-- [ ] NumPy-based retrieval baseline.
+- [ ] Detailed NumPy and FAISS comparison, including near-tie behaviour.
+- [ ] Hindi-to-English retrieval.
 - [ ] Retrieval evaluation.
 - [ ] Cross-lingual retrieval experiments.
 
 ### Current Development Focus
 
-The project is progressing from embedding generation and validation toward implementing and evaluating semantic retrieval.
+Exact retrieval with NumPy and FAISS is implemented. Both returned the same ranking on the local corpora when stored passage vectors were used as queries. Hindi-to-English retrieval quality has not yet been evaluated, and answer generation and the web application are not yet built.
 
 ## 9. Document Ingestion Outputs
 

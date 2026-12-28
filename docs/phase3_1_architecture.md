@@ -433,6 +433,8 @@ Tests must cover:
 
 Near-tie behavior must be investigated separately during Stage 3.7.
 
+**Implementation alignment note (28 December 2026):** The NumPy exact-retrieval module is `retrieval/search.py`, not `retrieval/numpy_search.py`; the existing filename is retained. The shared `SearchResult` also includes `metadata` as an additional field alongside the six fields specified in Section 5.1.
+
 ## 5.3 FAISS retrieval
 
 Implement FAISS using:
