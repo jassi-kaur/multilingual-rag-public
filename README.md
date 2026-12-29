@@ -156,10 +156,10 @@ The datasets/evaluation/ directory contains only the public document allowlist. 
 - [x] Stage 3.4 implementation and validation.
 - [x] NumPy exact retrieval with deterministic ranking.
 - [x] FAISS exact indexing, persistence and integrity verification.
+- [x] NumPy and FAISS comparison, including near-tie behaviour.
 
 **Pending:**
 
-- [ ] Detailed NumPy and FAISS comparison, including near-tie behaviour.
 - [ ] Hindi-to-English retrieval.
 - [ ] Retrieval evaluation.
 - [ ] Cross-lingual retrieval experiments.
